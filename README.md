@@ -1,23 +1,81 @@
-<h1 align="center">Hi 👋, I'm Matthew Rushmer</h1>
-<h3 align="center">I am a Cybersecurity and Data Science Student</h3>
+<!-- ============================  HERO  ============================ -->
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mattrushmer&label=Profile%20views&color=0e75b6&style=flat" alt="mattrushmer" /> </p>
+<img src="https://github.com/MattRushmer.png" width="120" style="border-radius:50%" alt="Matthew Rushmer" />
 
-- 🔭 I’m currently working on **my home lab and my own AI secuirty toolkit**
+<sub><code>@mattrushmer</code></sub>
 
-- 🌱 I’m currently learning **my Secuirity+ and AC-500**
+# Matthew Rushmer
 
-- 💬 Ask me about **Network and Cloud Security**
+<a href="https://github.com/MattRushmer">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=560&lines=Cybersecurity+%26+Data+Science+student;Building+a+home+lab+and+an+AI+security+toolkit;Studying+for+Security%2B+and+AZ-500;Building+with+Python+on+GitHub." alt="Typing intro" />
+</a>
 
-- 📫 How to reach me **matth.rushmer@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/matthew rushmer" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="matthew rushmer" height="30" width="40" /></a>
+<p>
+  <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=58A6FF" />
+  <img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=58A6FF" />
+  <img src="https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=58A6FF" />
+  <img src="https://img.shields.io/badge/C%23-0d1117?style=for-the-badge&logo=dotnet&logoColor=58A6FF" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+</div>
 
+---
 
+<!-- ==========================  PROJECTS  ========================== -->
+<h3 align="center"><code>PROJECTS.LIST</code> &nbsp;<sub>./projects.sh --all</sub></h3>
 
+<div align="center">
+
+<a href="https://github.com/MattRushmer/MatthewLab">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MattRushmer&repo=MatthewLab&theme=tokyonight&hide_border=false&border_color=30363d&bg_color=0d1117&title_color=e6edf3&icon_color=58A6FF" />
+</a>
+<a href="https://github.com/MattRushmer/CloudBuild">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MattRushmer&repo=CloudBuild&theme=tokyonight&border_color=30363d&bg_color=0d1117&title_color=e6edf3&icon_color=58A6FF" />
+</a>
+<br/>
+<a href="https://github.com/MattRushmer/MyBlog">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MattRushmer&repo=MyBlog&theme=tokyonight&border_color=30363d&bg_color=0d1117&title_color=e6edf3&icon_color=58A6FF" />
+</a>
+<a href="https://github.com/MattRushmer/MyToolKit">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MattRushmer&repo=MyToolKit&theme=tokyonight&border_color=30363d&bg_color=0d1117&title_color=e6edf3&icon_color=58A6FF" />
+</a>
+
+</div>
+
+---
+
+<!-- ======================  CONTRIBUTION GAME  ===================== -->
+<div align="center">
+
+<!-- Generated daily by .github/workflows/space-shooter.yml -->
+<img src="assets/space-shooter.gif" alt="Contribution graph space shooter" width="100%" />
+
+</div>
+
+---
+
+<!-- ========================  PROFILE SIGNAL  ====================== -->
+<h3 align="center">Profile Signal</h3>
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=MattRushmer&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=e6edf3&icon_color=58A6FF&text_color=c9d1d9" />
+<img height="165" src="https://streak-stats.demolab.com?user=MattRushmer&theme=tokyonight&background=0d1117&border=30363d&ring=58A6FF&fire=A371F7&currStreakLabel=58A6FF" />
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MattRushmer&layout=compact&langs_count=6&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=e6edf3" />
+
+</div>
+
+---
+
+<!-- ===========================  CONNECT  ========================== -->
+<div align="center">
+
+<a href="https://github.com/MattRushmer">
+  <img src="https://img.shields.io/badge/GitHub-@mattrushmer-0d1117?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" />
+</a>
+
+</div>
